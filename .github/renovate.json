@@ -18,12 +18,12 @@
       "groupName": "npm major dependencies"
     },
     {
-      "matchManagers": ["uv"],
+      "matchManagers": ["pep621"],
       "matchUpdateTypes": ["patch", "minor"],
       "groupName": "uv non-major dependencies"
     },
     {
-      "matchManagers": ["uv"],
+      "matchManagers": ["pep621"],
       "matchUpdateTypes": ["major"],
       "groupName": "uv major dependencies"
     },
